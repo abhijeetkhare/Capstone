@@ -1,0 +1,13 @@
+langgraph
+langchain-openai
+llama-index
+llama-index-embeddings-openai
+llama-index-embeddings-huggingface
+llama-index-llms-openai
+google-adk[a2a]
+crewai
+streamlit
+python-dotenv
+sentence-transformers
+uvicorn
+sqlalchemy
